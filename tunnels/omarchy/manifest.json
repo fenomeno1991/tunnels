@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.fenomeno1991.tunnels",
+  "name": "Tunnels",
+  "version": "2.0.0",
+  "author": "fenomeno1991",
+  "description": "OneConnect and WireGuard VPN tunnels, several at a time, with connect, disconnect and remembered gateways in a dropdown.",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "Panel.qml"
+  },
+  "barWidget": {
+    "displayName": "Tunnels",
+    "description": "Connect to OneConnect gateways and WireGuard tunnels",
+    "category": "Network",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  },
+  "license": "MIT"
+}

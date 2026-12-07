@@ -3,9 +3,9 @@ requires = ["setuptools>=61.0.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "clavister-oidc-vpn"
-version = "0.1.0"
-description = "Clavister OneConnect VPN OIDC client for Linux with Entra ID support"
+name = "tunnels"
+version = "0.2.0"
+description = "OneConnect (Clavister, Entra ID OIDC) and WireGuard VPN tunnels for Linux, several at a time"
 readme = "README.md"
 requires-python = ">=3.8"
 dependencies = [
@@ -18,7 +18,9 @@ classifiers = [
 ]
 
 [project.scripts]
-clavister-vpn = "clavister_vpn.cli:main"
+tunnels = "tunnels.cli:main"
+# Old name, kept so existing symlinks and keybindings keep working
+clavister-vpn = "tunnels.cli:main"
 
 [tool.setuptools.package-data]
-clavister_vpn = ["omarchy/*"]
+tunnels = ["omarchy/*"]
